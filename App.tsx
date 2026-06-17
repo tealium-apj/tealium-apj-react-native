@@ -17,8 +17,8 @@ const App = () => {
 
   useEffect(() => {
     const config: TealiumConfig = {
-      account: 'countryroadgroup',
-      profile: 'main',
+      account: 'success-ryunosuke-senda',
+      profile: 'mobile',
       environment: TealiumEnvironment.prod,
       collectors: [
         Collectors.AppData,
